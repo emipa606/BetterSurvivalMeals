@@ -1,6 +1,6 @@
 # [Better Survival Meals (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2063417558)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Agracores mod 
 https://steamcommunity.com/sharedfiles/filedetails/?id=1716979038
@@ -12,9 +12,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1716979038
 - If ideology is loaded there are also vegetarian and carnivore variants
 - Updated the graphics to make them more distinct
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 Mod Version: 1.2
 	
@@ -24,7 +24,7 @@ Features include:
 
 #  SIMPLE SURVIVAL MEAL 
 
-![Image]( https://imgur.com/eaMESi9.png )
+![Image]( https://img.litet.net/eaMESi9.png )
 (replaces normal survival meal)
 
 ** Work to make : <ins>300</ins> **
@@ -33,7 +33,7 @@ Features include:
 
 #  FINE SURVIVAL MEAL 
 
-![Image]( https://imgur.com/eleUy2e.png )
+![Image]( https://img.litet.net/eleUy2e.png )
 
 ** Work to make : ~~450~~ <ins>600</ins> **
 ** Value : ~~20~~ <ins>32</ins> **
@@ -42,7 +42,7 @@ Features include:
 
 #  LAVISH SURVIVAL MEAL 
 
-![Image]( https://imgur.com/1iev3u9.png )
+![Image]( https://img.litet.net/1iev3u9.png )
 
 ** Work to make : ~~800~~ <ins>1100</ins> **
 ** Value : ~~40~~ <ins>64</ins> **
@@ -70,13 +70,13 @@ Features include:
 
 *1.2: Added Chinese (traditional) language support by tubfan
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -84,4 +84,4 @@ Features include:
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/BetterSurvivalMeals?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2063417558) | tags:  vanilla
+[![Image](https://img.shields.io/github/v/release/emipa606/BetterSurvivalMeals?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2063417558) | vanilla

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <success>Normal</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>/Defs/TraderKindDef/stockGenerators/li[@Class = "StockGenerator_Category" and categoryDef = "FoodMeals"]/..</xpath>
+        <value>
+          <li Class="StockGenerator_Category">
+            <categoryDef>SurvivalMeals</categoryDef>
+            <thingDefCountRange>3~6</thingDefCountRange>
+            <countRange>12~50</countRange>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

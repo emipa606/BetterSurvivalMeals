@@ -12,10 +12,11 @@
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies />
   <loadAfter />
-  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Agracores mod 
 https://steamcommunity.com/sharedfiles/filedetails/?id=1716979038
 
@@ -26,20 +27,20 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1716979038
 - If ideology is loaded there are also vegetarian and carnivore variants
 - Updated the graphics to make them more distinct
 
-[img]https://i.imgur.com/pufA0kM.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
     [tr]
-        [td][url=https://dsc.gg/mlie][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td]
-        [td][url=https://github.com/emipa606/BetterSurvivalMeals][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+        [td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td]
+        [td][url=https://github.com/emipa606/BetterSurvivalMeals][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.imgur.com/WjDSfUn.png[/img][/td]
-        [td][img]https://i.imgur.com/h5VwTNL.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToRemove.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.imgur.com/Z4GOv8H.png[/img]
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 
 Mod Version: 1.2
 	
@@ -48,7 +49,7 @@ Mod Version: 1.2
 Features include:
 
 [h1] SIMPLE SURVIVAL MEAL [/h1]
-[img] https://imgur.com/eaMESi9.png [/img]
+[img] https://img.litet.net/eaMESi9.png [/img]
 (replaces normal survival meal)
 
 [b] Work to make : [u]300[/u] [/b]
@@ -56,7 +57,7 @@ Features include:
 [b] Nutrition : [u]0.9[/u] [/b]
 
 [h1] FINE SURVIVAL MEAL [/h1]
-[img] https://imgur.com/eleUy2e.png [/img]
+[img] https://img.litet.net/eleUy2e.png [/img]
 
 [b] Work to make : [strike]450[/strike] [u]600[/u] [/b]
 [b] Value : [strike]20[/strike] [u]32[/u] [/b]
@@ -64,7 +65,7 @@ Features include:
 [b] Taste thought : ate fine survival meal +5 [/b]
 
 [h1] LAVISH SURVIVAL MEAL [/h1]
-[img] https://imgur.com/1iev3u9.png [/img]
+[img] https://img.litet.net/1iev3u9.png [/img]
 
 [b] Work to make : [strike]800[/strike] [u]1100[/u] [/b]
 [b] Value : [strike]40[/strike] [u]64[/u] [/b]
@@ -89,17 +90,17 @@ Features include:
 
 *1.2: Added Chinese (traditional) language support by tubfan
 
-[img]https://i.imgur.com/PwoNOj4.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
-[*] Post your error-log using [url=https://steamcommunity.com/workshop/filedetails/?id=818773962]HugsLib[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
 [*] For best support, please use the Discord-channel for error-reporting.
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2063417558][img]https://img.shields.io/github/v/release/emipa606/BetterSurvivalMeals?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  vanilla</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.2</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2063417558][img]https://img.shields.io/github/v/release/emipa606/BetterSurvivalMeals?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | vanilla</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>
